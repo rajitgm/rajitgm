@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 🔭 I’m currently working on **AI/ML projects, NLP applications, and intelligent automation tools**<br><br>👯 I’m looking to collaborate on **AI/ML, Generative AI, NLP, and Open Source projects**<br><br>🤝 I’m looking for help with **Advanced Machine Learning, Deep Learning, MLOps, and building production-ready AI systems**<br><br>🌱 I’m currently learning **Python, Machine Learning, Deep Learning, Generative AI, LLMs, and MLOps**<br><br>💬 Ask me about **Python, Machine Learning, NLP, PyTorch, Streamlit, AI projects, and Git/GitHub**<br><br>⚡ Fun fact: **I enjoy turning AI ideas into working projects and experimenting with different AI models and tools**<br>
 
 
